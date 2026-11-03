@@ -11,6 +11,10 @@ const routes = require("./routes/api");
 const app = express();
 const port = process.env.PORT || 5000;
 app.set("trust proxy", 1);
+<<<<<<< HEAD
+=======
+
+>>>>>>> fcf7a2f (Fix secure session cookies behind Render proxy)
 app.use(cors({
   origin: true,
   credentials: true
