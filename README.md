@@ -393,13 +393,29 @@ This activity helped me understand systematic software testing, functional valid
 
 **Code Changes:** No source files were modified during test checklist generation.
 
-12.Live Demo Link
+12.Live Demo Link   https://food-link-mern.onrender.com
 
-13.Github Repositry Link
+13.Github Repositry Link  https://github.com/JANASREE-P/food-link-mern.git
 
 14.Screenshots
 
+<img width="1655" height="866" alt="Screenshot 2026-11-06 200945" src="https://github.com/user-attachments/assets/bf96a840-a37f-49bb-a46f-73a50380a826" />
+
+<img width="797" height="737" alt="Screenshot 2026-11-06 201127" src="https://github.com/user-attachments/assets/a4c6fc1d-7dc6-4c78-bd17-2e15c272b210" />
+<img width="797" height="737" alt="Screenshot 2026-11-06 201127" src="https://github.com/user-attachments/assets/d7325ae7-b6ec-4195-9c1d-c47697d12af9" />
+<img width="797" height="737" alt="Screenshot 2026-11-06 201127" src="https://github.com/user-attachments/assets/737e2fb5-0e1d-45c8-8640-19b5fed7bb37" />
+
+
+
+
+
 15.Conclusion
+
+Food Link provides a digital solution for managing surplus food redistribution by connecting donors, NGOs, and volunteers through a unified platform.
+
+By combining a MERN-based web application with AI-assisted food identification and expiry-based urgency management, the project aims to make food donation more organized, accessible, and efficient.
+
+The platform demonstrates the practical integration of full-stack web development, database management, authentication, REST APIs, and deep learning to address a real-world social problem.
 
 
 
